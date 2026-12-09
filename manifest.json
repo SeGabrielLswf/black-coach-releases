@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.02",
-  "versionCode": 2,
-  "publishedAt": "2026-11-19",
-  "notes": "Pliegues con la fórmula de Durnin y Womersley: bíceps, tríceps, subescapular y suprailíaco, con edad y género. Cada tabla de entrenamiento sale distinta y no repite ejercicios en la semana. Los clientes nuevos, el progreso y la nutrición se guardan en la nube también desde la tablet. Se acabó el «Cliente no encontrado». El plan de alimentación sale en segundos y la pantalla de Entreno ya no se queda en negro.",
+  "versionName": "1.0.03",
+  "versionCode": 3,
+  "publishedAt": "2026-12-09",
+  "notes": "Agrega o quita ejercicios sin límite de 4. Series, repeticiones, RPE y RIR se editan en la tabla. Volumen semanal por grupo muscular. Progresión de cargas con gráfica. Descanso y cardio editables, también en el PDF. Tiempo entrenando con rangos claros. La tabla guardada se abre al entrar y conserva el historial de cargas.",
   "android": {
-    "versionName": "1.0.02",
-    "versionCode": 2,
-    "downloadUrl": "https://github.com/SeGabrielLswf/black-coach-releases/releases/download/v1.0.02/BlackCoach-1.0.02.apk"
+    "versionName": "1.0.03",
+    "versionCode": 3,
+    "downloadUrl": "https://github.com/SeGabrielLswf/black-coach-releases/releases/download/v1.0.03/BlackCoach-1.0.03.apk"
   },
   "windows": {
     "versionName": "1.0.01",
